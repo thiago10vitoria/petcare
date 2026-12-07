@@ -11,7 +11,7 @@ da clínica veterinária PetCare, com MySQL (PDO) e autenticação por token.
 ## Como rodar
 
 1. Instale e abra o **XAMPP**; inicie **Apache** e **MySQL**.
-2. Clone este repositório dentro de `htdocs`, de modo que a pasta fique em `htdocs/petcare`.
+2. Copie para o `htdocs` apenas a pasta `petcare` mais interna, a que contém o `index.php`. O caminho final deve ser `htdocs/petcare/index.php`.
 3. Crie o banco rodando o script (apaga e recria tudo do zero):
 
    * pelo phpMyAdmin ou MySQL Workbench (abrir `banco.sql` e executar), ou
