@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Faz o Apache repassar o cabeçalho Authorization para o PHP
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Qualquer caminho que não seja um arquivo real vai para o index.php (roteador)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
